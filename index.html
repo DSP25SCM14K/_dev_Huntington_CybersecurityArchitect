@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dev Kumar - Cybersecurity Architect portfolio for cloud-native security, Kubernetes hardening, CNAPP, DevSecOps, and AI runtime protection.">
+  <title>Dev Kumar | Cybersecurity Architect</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <canvas id="mesh-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Dev Kumar home">
+      <span class="brand-mark">DK</span>
+      <span>Dev Kumar</span>
+    </a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#brief">Brief</a>
+      <a href="#security-map">Security Map</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <img class="hero-image" src="assets/cybersecurity-architecture-hero.png" alt="Abstract cloud-native cybersecurity architecture with protected Kubernetes, policy gates, telemetry, and secure banking systems">
+      <div class="hero-overlay"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">Cybersecurity Architect | Cloud-Native Security Engineer</p>
+        <h1>Dev Kumar</h1>
+        <p class="hero-lede">
+          I design security controls that move as fast as engineering teams: Kubernetes hardening, CNAPP visibility, policy-as-code, CI/CD guardrails, and AI runtime protection for resilient production platforms.
+        </p>
+        <div class="rotator" aria-live="polite">
+          <span>Building</span>
+          <strong id="rotating-text">container security architecture</strong>
+        </div>
+        <div class="hero-actions">
+          <a class="btn primary" href="mailto:devkumar.dklv@gmail.com">Email</a>
+          <a class="btn" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+          <a class="btn" href="https://leetcode.com/u/dev_kumar_dklv/" target="_blank" rel="noreferrer">LeetCode</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="metrics band" aria-label="Impact metrics">
+      <div class="metric reveal">
+        <span class="metric-value" data-count="8">0</span>
+        <span class="metric-suffix">+</span>
+        <p>years across security, platform, cloud, and backend engineering</p>
+      </div>
+      <div class="metric reveal">
+        <span class="metric-value" data-count="70">0</span>
+        <span class="metric-suffix">%</span>
+        <p>critical container vulnerability reduction through deploy-path hardening</p>
+      </div>
+      <div class="metric reveal">
+        <span class="metric-value" data-count="45">0</span>
+        <span class="metric-suffix">+</span>
+        <p>applications governed through hardened platform and DevSecOps workflows</p>
+      </div>
+      <div class="metric reveal">
+        <span class="metric-value" data-count="99">0</span>
+        <span class="metric-suffix">.99%</span>
+        <p>uptime mindset for security architecture in production-critical systems</p>
+      </div>
+    </section>
+
+    <section id="brief" class="section split">
+      <div class="section-copy reveal">
+        <p class="eyebrow">Security Architecture Brief</p>
+        <h2>Controls with evidence, speed, and operational calm.</h2>
+        <p>
+          My work sits where infrastructure, software delivery, and security operations meet. I build guardrails that prevent unsafe change, harden runtime surfaces, and leave behind traceable evidence for regulated engineering teams.
+        </p>
+      </div>
+      <div class="principle-grid">
+        <article class="principle reveal">
+          <span class="principle-icon">01</span>
+          <h3>Design controls that travel</h3>
+          <p>Terraform, OPA/REGO, container baselines, and CI/CD gates make secure patterns repeatable across teams and environments.</p>
+        </article>
+        <article class="principle reveal">
+          <span class="principle-icon">02</span>
+          <h3>Pressure-test AI workflows</h3>
+          <p>Prompt-injection defense, adversarial testing, and OWASP LLM Top 10 thinking protect RAG and agentic systems before they reach users.</p>
+        </article>
+        <article class="principle reveal">
+          <span class="principle-icon">03</span>
+          <h3>Operate with production empathy</h3>
+          <p>Monitoring, triage playbooks, cluster troubleshooting, and rollback discipline keep security useful when systems are under stress.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="security-map" class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Reference Architecture</p>
+        <h2>From commit to runtime, every layer produces a security signal.</h2>
+      </div>
+
+      <div class="architecture reveal" aria-label="Cybersecurity architecture diagram">
+        <div class="diagram-node source">
+          <span>Commit</span>
+          <strong>Code + IaC</strong>
+          <small>GitHub Actions, Jenkins, Terraform</small>
+        </div>
+        <div class="diagram-node policy">
+          <span>Gate</span>
+          <strong>OPA/REGO</strong>
+          <small>Misconfig blocks, NIST mapping</small>
+        </div>
+        <div class="diagram-node scan">
+          <span>Inspect</span>
+          <strong>CNAPP + SAST</strong>
+          <small>Prisma, Wiz, image and IaC scans</small>
+        </div>
+        <div class="diagram-node runtime">
+          <span>Run</span>
+          <strong>Kubernetes</strong>
+          <small>EKS, AKS, OpenShift, pod hardening</small>
+        </div>
+        <div class="diagram-node ai">
+          <span>Protect</span>
+          <strong>AI Runtime</strong>
+          <small>RAG guardrails, prompt-injection testing</small>
+        </div>
+        <div class="diagram-node observe">
+          <span>Respond</span>
+          <strong>Telemetry</strong>
+          <small>Alerts, triage, incident response</small>
+        </div>
+        <svg class="diagram-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+          <path class="path path-one" d="M12 28 C28 10 39 28 48 18 C62 5 75 17 86 28"></path>
+          <path class="path path-two" d="M13 73 C28 90 38 70 48 82 C62 95 75 82 87 72"></path>
+          <path class="path path-three" d="M20 50 C35 38 50 38 66 50 C75 58 82 56 90 50"></path>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section controls-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Builder Mindset</p>
+        <h2>The strongest security work leaves engineers faster, not slower.</h2>
+      </div>
+      <div class="control-grid">
+        <article class="control-card reveal">
+          <span class="pulse-dot"></span>
+          <h3>Pre-deploy prevention</h3>
+          <p>Policy checks, image scans, IaC validation, and hardened manifests catch risky changes while they are still cheap to fix.</p>
+        </article>
+        <article class="control-card reveal">
+          <span class="pulse-dot amber"></span>
+          <h3>Runtime assurance</h3>
+          <p>CNAPP signals, container baselines, least-privilege secrets handling, and cluster observability keep production surfaces measurable.</p>
+        </article>
+        <article class="control-card reveal">
+          <span class="pulse-dot green"></span>
+          <h3>AI abuse resistance</h3>
+          <p>Adversarial prompts, tool-boundary tests, RAG validation, and structured response constraints reduce agentic workflow exposure.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Experience</p>
+        <h2>Security execution across AI platforms, Kubernetes, OpenShift, and infrastructure.</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="experience-item reveal">
+          <div class="experience-meta">
+            <span>Mar 2025 - Present</span>
+            <strong>Chicago, IL</strong>
+          </div>
+          <div class="experience-body">
+            <h3>Sprouts AI</h3>
+            <p>Software Engineer (AI Security / Cloud-Native)</p>
+            <ul>
+              <li>Designed and implemented runtime security controls for internal LLMs and agentic AI workflows, hardening custom RAG and generative AI pipelines against prompt injection via adversarial testing aligned to the OWASP LLM Top 10.</li>
+              <li>Containerized Python/FastAPI AI services onto multi-cloud Kubernetes (EKS + AKS) and integrated CNAPP scanning (Prisma Cloud/Wiz) plus pod and image hardening into the deploy path, cutting critical container vulnerabilities ~70%.</li>
+              <li>Authored Terraform IaC and custom policy-as-code control checks in REGO/OPA enforced through GitHub Actions CI/CD, blocking misconfigured workloads pre-deploy while sustaining zero-touch, autoscaled deployments.</li>
+              <li>Collaborated with AI engineering and DevOps teams to embed security-by-design across agentic pipelines, mapping controls to NIST and OWASP standards while sustaining 99.9% uptime.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item reveal">
+          <div class="experience-meta">
+            <span>Aug 2023 - Mar 2025</span>
+            <strong>Chicago, IL</strong>
+          </div>
+          <div class="experience-body">
+            <h3>Resilience Inc</h3>
+            <p>Software Engineer (Platform Security / DevSecOps)</p>
+            <ul>
+              <li>Troubleshot and secured Kubernetes and OpenShift clusters and container orchestration networking across multi-account AWS and Azure, resolving pod failures, resource limits, health checks, and rollbacks while reducing incident triage time 40%.</li>
+              <li>Deployed Java/Spring Boot, Python/FastAPI, and Node.js microservices on OpenShift using container images, routes, services, ConfigMaps, Secrets, and persistent volumes, managing workloads across dev, staging, and production under enterprise governance.</li>
+              <li>Integrated SAST, image, and IaC security scanning into OpenShift-integrated CI/CD and ArgoCD GitOps pipelines, automating image builds and environment promotion across 45+ applications on a hardened internal platform.</li>
+              <li>Provided subject-matter expertise to operational alert monitoring and response, remediating container and application security events under PCI-aligned controls.</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="experience-item reveal">
+          <div class="experience-meta">
+            <span>Apr 2018 - Aug 2023</span>
+            <strong>Platform and infrastructure</strong>
+          </div>
+          <div class="experience-body">
+            <h3>Tata Steel</h3>
+            <p>Software Engineer (Security / Infrastructure)</p>
+            <ul>
+              <li>Implemented and managed enterprise network and application security platforms (Palo Alto firewalls, OSPF/BGP segmentation), hardening production-critical infrastructure at 99.99% uptime.</li>
+              <li>Developed Infrastructure-as-Code and Python automation that provisioned and verified on-prem and cloud security services, cutting manual configuration time 60%.</li>
+              <li>Built and secured cloud-native microservices on containerized infrastructure (Docker/Kubernetes), integrating automated security testing into Git-based CI/CD pipelines.</li>
+              <li>Led and mentored a 10-15+ engineer team, driving security-by-design principles, NIST-aligned hardening, and incident response across infrastructure and applications.</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Project Evidence</p>
+        <h2>Hands-on systems across security, AI, distributed infrastructure, mobile, and data.</h2>
+      </div>
+
+      <div class="filters reveal" aria-label="Project filters">
+        <button class="filter active" type="button" data-filter="all">All</button>
+        <button class="filter" type="button" data-filter="security">Security</button>
+        <button class="filter" type="button" data-filter="ai">AI</button>
+        <button class="filter" type="button" data-filter="systems">Systems</button>
+        <button class="filter" type="button" data-filter="apps">Apps</button>
+        <button class="filter" type="button" data-filter="data">Data</button>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card reveal" data-category="security systems">
+          <span class="project-type">Cloud-Native Security</span>
+          <h3>Experimental Operating System</h3>
+          <p>Operating-system lab work showing kernel-level thinking, process isolation, storage, and system internals useful for low-level security reasoning.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/EXPOS" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="Experimental Operating System" data-demo="Demo walkthrough: boot flow, kernel services, process scheduling, memory/storage concepts, and how system-level control decisions influence secure platform design.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="security systems">
+          <span class="project-type">Kubernetes</span>
+          <h3>Voting App</h3>
+          <p>Multi-service Kubernetes deployment showing manifests, service boundaries, container networking, and secure operations fundamentals.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/Kubernetes-K8" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="Voting App" data-demo="Demo walkthrough: Kubernetes manifests, service routing, pod lifecycle, networking, and how deployment controls support secure platform operations.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="security systems">
+          <span class="project-type">Kernel Security</span>
+          <h3>Character Device Driver</h3>
+          <p>Linux driver implementation that demonstrates device interfaces, kernel boundaries, and disciplined handling of privileged execution paths.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/Character-Device-Driver" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="Character Device Driver" data-demo="Demo walkthrough: module load, character device registration, read/write paths, and boundary checks around user-to-kernel interaction.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai security">
+          <span class="project-type">Agentic RAG</span>
+          <h3>AskMyStore</h3>
+          <p>LangGraph orchestration and RAG assistant with practical guardrails around retrieval, tool use, and response quality.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/AskMyStore" target="_blank" rel="noreferrer">Source</a>
+            <a href="https://askmystore.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai security">
+          <span class="project-type">MCP Security</span>
+          <h3>MCP</h3>
+          <p>Model Context Protocol work focused on controlled tool exposure, safe agent integration, and extensible AI runtime surfaces.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/MCP" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="MCP" data-demo="Demo walkthrough: tool registration, request boundaries, agent-to-tool calls, and security considerations for exposing system capabilities to LLM runtimes.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai security">
+          <span class="project-type">LangChain</span>
+          <h3>LangChain Chat with Search</h3>
+          <p>LLM agent with search-oriented tool calling, useful for thinking through prompt boundaries, retrieval quality, and safe external actions.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/LangChain-Chat-with-Search" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="LangChain Chat with Search" data-demo="Demo walkthrough: query intake, search tool invocation, answer synthesis, and guardrails for tool-use boundaries.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ai security">
+          <span class="project-type">Agent Orchestration</span>
+          <h3>AgentFlow</h3>
+          <p>Agent orchestration project using OpenAI Agent SDK patterns for multi-step reasoning, delegation, and controlled workflow execution.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/openAI-Agent-SDK" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="AgentFlow" data-demo="Demo walkthrough: agent handoffs, instruction scopes, task decomposition, and runtime controls around autonomous workflow execution.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="data ai">
+          <span class="project-type">Published ML Research</span>
+          <h3>Movie Recommendation Study</h3>
+          <p>IEEE publication and implementation comparing recommendation approaches with feature engineering and improved error functions.</p>
+          <div class="project-actions">
+            <a href="https://ieeexplore.ieee.org/document/10094480" target="_blank" rel="noreferrer">Paper</a>
+            <a href="https://github.com/devthedevil/Comparative-Study-of-Movie-Recommendation-System/blob/main/Netflix_Movie.ipynb" target="_blank" rel="noreferrer">Source</a>
+            <a href="https://drive.google.com/file/d/1rayr6Cht6quyLUJOXWOAcBi_rxQp2Ol0/view" target="_blank" rel="noreferrer">Certificate</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="systems">
+          <span class="project-type">Hardware Systems</span>
+          <h3>16-Bit RISC Processor</h3>
+          <p>Processor design lab work connecting digital logic, instruction execution, memory, and low-level architecture fundamentals.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/Hardware-lab" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="16-Bit RISC Processor" data-demo="Demo walkthrough: instruction format, datapath modules, control flow, and how processor-level decisions surface in systems reliability and security.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="data systems">
+          <span class="project-type">Market Data</span>
+          <h3>Real-time Stock Market Analysis Pipeline</h3>
+          <p>Streaming pipeline work for real-time ingestion, processing, and analysis under latency-sensitive data movement.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/Realtime-Stock-Market-Analysis" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="Real-time Stock Market Analysis Pipeline" data-demo="Demo walkthrough: feed ingestion, streaming transforms, storage/analysis flow, and reliability controls around real-time market signals.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="data systems">
+          <span class="project-type">Low-Latency C++</span>
+          <h3>CME MDP 3.0 Multicast Feed Handler</h3>
+          <p>Market-data feed handler emphasizing protocol parsing, throughput, packet handling, and deterministic systems behavior.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/CME-Multicast-Market-Data-Feed-Handler-C-" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="CME MDP 3.0 Multicast Feed Handler" data-demo="Demo walkthrough: multicast packet handling, message decoding, sequence integrity, and resilient low-latency data processing.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="data apps">
+          <span class="project-type">Trading Intelligence</span>
+          <h3>TradeSentinel</h3>
+          <p>Market-aware application with a live deployment, combining analysis, interface design, and production delivery.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/tradesentinel" target="_blank" rel="noreferrer">Source</a>
+            <a href="https://tradesentinel.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="apps">
+          <span class="project-type">Full-Stack App</span>
+          <h3>HireLoop</h3>
+          <p>Hiring workflow project demonstrating product engineering, data modeling, and application delivery discipline.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/hireloop" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="HireLoop" data-demo="Demo walkthrough: candidate workflow, state transitions, application data model, and production-minded user flow decisions.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="apps">
+          <span class="project-type">Mobile</span>
+          <h3>Pitch Perfect</h3>
+          <p>iOS app work that demonstrates mobile interaction design, audio handling, and disciplined app structure.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/Pitch_Perfect" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="Pitch Perfect" data-demo="Demo walkthrough: record, transform, and playback flow across the iOS app with attention to state handling and user feedback.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="apps">
+          <span class="project-type">Android</span>
+          <h3>TicTacToe Game</h3>
+          <p>Android game implementation focused on simple state, interaction feedback, and mobile application fundamentals.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/TicTacToe-Game" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="TicTacToe Game" data-demo="Demo walkthrough: board state, win detection, reset flow, and user interaction handling in the Android app.">Demo</button>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="apps">
+          <span class="project-type">Application</span>
+          <h3>Strangers</h3>
+          <p>Application project demonstrating end-to-end product development, interface flow, and maintainable implementation patterns.</p>
+          <div class="project-actions">
+            <a href="https://github.com/devthedevil/Strangers" target="_blank" rel="noreferrer">Source</a>
+            <button type="button" data-demo-title="Strangers" data-demo="Demo walkthrough: user flow, application state, feature boundaries, and implementation structure.">Demo</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section credentials-contact" id="contact">
+      <div class="credentials reveal">
+        <p class="eyebrow">Credentials</p>
+        <h2>CKS and CKA certified, with security work grounded in standards.</h2>
+        <div class="credential-list">
+          <span>Certified Kubernetes Security Specialist (CKS)</span>
+          <span>Certified Kubernetes Administrator (CKA)</span>
+          <span>NIST, PCI, OWASP, OWASP LLM Top 10</span>
+          <span>Illinois Institute of Technology - M.S., Computer Science</span>
+          <span>National Institute of Technology Calicut - B.S., Computer Science</span>
+        </div>
+      </div>
+      <div class="contact-panel reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Security-minded engineering starts with clear tradeoffs.</h2>
+        <p>Available for cybersecurity architecture, cloud-native hardening, DevSecOps, AI security, and platform security engineering conversations.</p>
+        <div class="contact-actions">
+          <a class="btn primary" href="mailto:devkumar.dklv@gmail.com">devkumar.dklv@gmail.com</a>
+          <a class="btn" href="tel:+13125328223">+1-312-532-8223</a>
+          <a class="btn" href="https://github.com/devthedevil" target="_blank" rel="noreferrer">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="demo-modal" id="demo-modal">
+    <div class="modal-shell">
+      <button class="modal-close" type="button" aria-label="Close demo">x</button>
+      <p class="eyebrow">Project Demo</p>
+      <h2 id="demo-title">Demo</h2>
+      <p id="demo-copy"></p>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
